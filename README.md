@@ -135,7 +135,7 @@ Once the stems are in Live, [`studio/`](studio/) has tools for the arranging wor
 - **Stem sync:** rebuild every stem under a cut-up resample, keeping each part in place.
 - **Claude Code skills** for these workflows, plus example per-instrument notes to adapt to your own setup.
 
-Some tools need extras that aren't in this repo (an external DrumSep wrapper, or an ableton-mcp build with the stem-sync module). [`studio/README.md`](studio/README.md) lists what each one needs.
+The stem-sync tools need the ableton-mcp build in [`studio/ableton-mcp/`](studio/ableton-mcp/STUDIO.md), not the upstream one. The drum splitter needs an external DrumSep wrapper that isn't in this repo. [`studio/README.md`](studio/README.md) lists what each tool needs.
 
 ## Honest limitations
 
@@ -163,7 +163,7 @@ Issues and PRs are welcome. [`CONTRIBUTING.md`](CONTRIBUTING.md) covers setup, t
 
 ## Credits & Licenses
 
-Stemcell is **MIT-licensed** (see [`LICENSE`](LICENSE)). It stands on excellent open-source work, all downloaded at runtime (not redistributed here) — see [`NOTICE`](NOTICE):
+Stemcell is **MIT-licensed** (see [`LICENSE`](LICENSE)). It stands on excellent open-source work, downloaded at runtime rather than redistributed here, except for a modified copy of ableton-mcp in [`studio/ableton-mcp/`](studio/ableton-mcp/) — see [`NOTICE`](NOTICE):
 
 | Project | Role | License |
 |---|---|---|
