@@ -31,9 +31,11 @@ redistributed as part of this repository. Each is used under its own license:
 - soundfile — BSD-3-Clause
 - NumPy, SciPy, scikit-learn — BSD-3-Clause
 
-Optional integrations (installed separately, not bundled):
+Included in this repository, with modifications:
 - ableton-mcp — Siddharth Ahuja — MIT License
   https://github.com/ahujasid/ableton-mcp
+  Copy: studio/ableton-mcp/ (license: studio/ableton-mcp/LICENSE,
+  changes: studio/ableton-mcp/STUDIO.md)
 
 ================================================================================
 COPYRIGHT & FAIR USE
