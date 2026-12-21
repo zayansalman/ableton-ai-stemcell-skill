@@ -6,5 +6,5 @@ In short: be kind, be constructive, and assume good faith. Harassment, personal 
 discrimination are not welcome in issues, PRs or any other project space.
 
 To report a problem, contact the maintainer ([@zayansalman](https://github.com/zayansalman)) privately through
-[GitHub's private reporting](https://github.com/zayansalman/ableton-ai-stemcell-skill/security/advisories/new).
+[GitHub's private reporting](https://github.com/zayansalman/ableton-ai-toolkit/security/advisories/new).
 Reports are kept confidential.
