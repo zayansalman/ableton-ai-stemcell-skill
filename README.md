@@ -15,7 +15,7 @@ It runs **entirely locally** (built and tested on Apple Silicon, M2 / 8 GB). No 
 
 ---
 
-**Contents:** [What it does](#what-it-does) · [Example](#what-a-dissection-looks-like) · [Architecture](#architecture) · [Requirements](#requirements) · [Install](#install) · [Quickstart](#quickstart) · [Output](#output-contract) · [Claude Code](#use-with-claude-code) · [Studio tools](#studio-tools-arrangement-side) · [Limitations](#honest-limitations) · [Contributing](#contributing) · [Credits](#credits--licenses)
+**Contents:** [What it does](#what-it-does) · [Example](#what-a-dissection-looks-like) · [Architecture](#architecture) · [Requirements](#requirements) · [Install](#install) · [Quickstart](#quickstart) · [Output](#output-contract) · [Claude Code](#use-with-claude-code) · [Studio tools](#studio-tools-arrangement-side) · [Limitations](#honest-limitations) · [Contributing](#contributing) · [Support](#support) · [Credits](#credits--licenses)
 
 ## What it does
 
@@ -160,6 +160,10 @@ The stem-sync tools need the ableton-mcp build in [`studio/ableton-mcp/`](studio
 Issues and PRs are welcome. [`CONTRIBUTING.md`](CONTRIBUTING.md) covers setup, tests and ground rules. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security problem privately, see [`SECURITY.md`](SECURITY.md).
 
 **Contributors:** [Zayan Salman](https://github.com/zayansalman) (author) · [Shadwaan](https://github.com/Shadwaan) (studio tools and skills)
+
+## Support
+
+If this saves you time, you can [buy me a coffee](https://buymeacoffee.com/zayansalman) or send a tip via [PayPal](https://paypal.me/zayankhan). Totally optional.
 
 ## Credits & Licenses
 
