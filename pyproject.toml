@@ -29,8 +29,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/zayansalman/ableton-ai-stemcell-skill"
-Issues = "https://github.com/zayansalman/ableton-ai-stemcell-skill/issues"
+Homepage = "https://github.com/zayansalman/ableton-ai-toolkit"
+Issues = "https://github.com/zayansalman/ableton-ai-toolkit/issues"
 
 [project.scripts]
 stemcell = "stemcell.cli:main"
